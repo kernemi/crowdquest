@@ -1,0 +1,92 @@
+# ========================
+# Node / PNPM
+# ========================
+node_modules/
+.pnpm-store/
+.npm/
+dist/
+build/
+.cache/
+.turbo/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# ========================
+# Environment Variables (IMPORTANT)
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+
+# ========================
+# React Native / Expo
+# ========================
+apps/mobile/.expo/
+apps/mobile/.expo-shared/
+apps/mobile/node_modules/
+apps/mobile/android/build/
+apps/mobile/android/app/build/
+apps/mobile/ios/build/
+apps/mobile/ios/Pods/
+apps/mobile/ios/DerivedData/
+apps/mobile/metro-cache/
+apps/mobile/.gradle/
+
+# ========================
+# Android
+# ========================
+*.keystore
+*.jks
+
+# ========================
+# iOS
+# ========================
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+
+# ========================
+# Foundry (Smart Contracts)
+# ========================
+packages/contracts/cache/
+packages/contracts/out/
+packages/contracts/broadcast/
+packages/contracts/lib/
+
+# (Optional: if you want reproducible builds, DO NOT ignore lib/)
+# packages/contracts/lib/
+
+# ========================
+# Coverage / Testing
+# ========================
+coverage/
+*.lcov
+
+# ========================
+# Turbo Repo
+# ========================
+.turbo/
+
+# ========================
+# Misc
+# ========================
+*.tmp
+*.temp
